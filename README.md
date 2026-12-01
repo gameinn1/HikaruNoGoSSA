@@ -175,7 +175,9 @@ I highly recommend reading some of the 90+ page [Full changelog pdf](https://git
 
 As you can understand, doing 75 episodes plus the special was lots of work. I've just accepted there will be errors and the main reason for publicly releasing in June 2026 is to get as many eyes on the project as possible. If you come across any errors, please make an issues post on the github [here](https://github.com/gameinn1/HikaruNoGoSSA/issues) and I can try to fix them. The final goal is to have multiple people watch and if any big errors are found, rerelease a v2 with fixes for the 25th anniversary in October 2026. For playback I recommend mpv.
 
-Update December 1st 2026: These subtitles have been a big part of the Hikaru no Go 25th anniversary rewatch on Reddit: https://www.reddit.com/r/anime/comments/1vnn7g7/hikaru_no_go_25th_anniversary_rewatch/
+### Update December 1st 2026 
+
+These subtitles have been a big part of the Hikaru no Go 25th anniversary rewatch on Reddit: https://www.reddit.com/r/anime/comments/1vnn7g7/hikaru_no_go_25th_anniversary_rewatch/
 
 Thankfully there seems to have been no glaring errors so I doubt a rerelease (v2) will happen. For any small mistakes I listed them at the end of the Full changelog. I also included instructions/batch script to remux the subtitles in (this github has the latest scripts) if you don't want to load the subtitle files externally. The only time I would consider another version would be to add proper dual audio but I don't know enough about that.
 
