@@ -17,8 +17,9 @@ Video File: [Moozzi2] Hikaru no Go - 09 (BD 1440x1080 x.264 Flac).mkv
 Video AR Mode: 4
 Video AR Value: 1.333333
 Video Zoom Percent: 0.625000
-Active Line: 24
-Video Position: 3903
+Scroll Position: 209
+Active Line: 227
+Video Position: 19802
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -266,8 +267,8 @@ Dialogue: 0,0:13:32.00,0:13:32.71,Default,,0,0,0,,...6
 Dialogue: 0,0:13:34.71,0:13:36.38,Thinking,,0,0,0,,Keep moving Touya!
 Dialogue: 0,0:13:36.50,0:13:40.63,Thinking,,0,0,0,,Upon this battlefield which you can't see,\Nyou shall wander around blindly and die!
 Dialogue: 0,0:13:41.68,0:13:42.89,Default,,0,0,0,,Touya are you here?
-Dialogue: 0,0:13:44.29,0:13:45.39,Default,,0,0,0,,Hitaka... sempai!
-Dialogue: 0,0:13:45.89,0:13:47.72,Default,,0,0,0,,Itou... kojima too?
+Dialogue: 0,0:13:44.29,0:13:45.39,Default,,0,0,0,,Hidaka... sempai!
+Dialogue: 0,0:13:45.89,0:13:47.72,Default,,0,0,0,,Itou... Kojima too?
 Dialogue: 0,0:13:48.74,0:13:50.15,Default,,0,0,0,,Oh hey, Touya...
 Dialogue: 0,0:13:50.85,0:13:53.06,Default,,0,0,0,,you said you'd play a tutoring game with me earlier...
 Dialogue: 0,0:14:00.49,0:14:00.99,Default,,0,0,0,,Huh?

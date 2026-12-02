@@ -17,9 +17,9 @@ Video File: [Moozzi2] Hikaru no Go - 12 (BD 1440x1080 x.264 Flac).mkv
 Video AR Mode: 4
 Video AR Value: 1.333333
 Video Zoom Percent: 0.625000
-Scroll Position: 104
-Active Line: 120
-Video Position: 12178
+Scroll Position: 125
+Active Line: 135
+Video Position: 13791
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -175,7 +175,7 @@ Dialogue: 0,0:09:22.91,0:09:24.25,Default,,0,0,0,,Thank you for the game.
 Dialogue: 0,0:09:28.55,0:09:29.97,Default,,0,0,0,,I didn't stand a chance.
 Dialogue: 0,0:09:31.17,0:09:32.51,Background,,0,0,0,,Not at all!
 Dialogue: 0,0:09:32.59,0:09:34.43,Background,,0,0,0,,You were far better than I thought.
-Dialogue: 0,0:09:35.20,0:09:37.19,Default,,0,0,0,,You were just to good,
+Dialogue: 0,0:09:35.20,0:09:37.19,Default,,0,0,0,,You were just too good,
 Dialogue: 0,0:09:37.81,0:09:39.23,Default,,0,0,0,,you saw far deeper than I did.
 Dialogue: 0,0:09:39.60,0:09:41.52,Default,,0,0,0,,Perhaps I tried to control the center too much.
 Dialogue: 0,0:09:42.52,0:09:45.31,Background,,0,0,0,,It probably won't work because of all the\Ndiscontinuities in your stone formations.

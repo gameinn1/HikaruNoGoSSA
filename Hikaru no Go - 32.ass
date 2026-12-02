@@ -17,9 +17,9 @@ Video File: [Moozzi2] Hikaru no Go - 32 (BD 1440x1080 x.264 Flac).mkv
 Video AR Mode: 4
 Video AR Value: 1.333333
 Video Zoom Percent: 0.625000
-Scroll Position: 177
-Active Line: 198
-Video Position: 25000
+Scroll Position: 138
+Active Line: 150
+Video Position: 19974
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -193,7 +193,7 @@ Dialogue: 0,0:13:35.48,0:13:39.20,Default,,0,0,0,,Waya said "Shindou that idiot,
 Dialogue: 0,0:13:40.67,0:13:48.57,Default,,0,0,0,,It's not just you Shindou, I have two losses,\NFuku has two losses... it's really bad.
 Dialogue: 0,0:13:50.32,0:13:51.10,Default,,0,0,0,,Morning!
 Dialogue: 0,0:13:51.41,0:13:52.05,Default,,0,0,0,,Morning!
-Dialogue: 0,0:13:53.09,0:13:55.97,Default,,0,0,0,,To think, Iijima-kun got three wins.
+Dialogue: 0,0:13:53.06,0:13:55.97,Default,,0,0,0,,To think, Iijima-kun and the others got three wins.
 Dialogue: 0,0:13:56.36,0:13:59.07,Default,,0,0,0,,Oh yeah! Where's Tsubaki!?
 Dialogue: 0,0:13:59.43,0:14:02.36,Default,,0,0,0,,The beard guy got three wins and moved on.
 Dialogue: 0,0:14:02.49,0:14:04.47,Default,,0,0,0,,Oh, so he's not here.
